@@ -1,0 +1,14 @@
+# Input for computer-use-demo-requirements.txt, the hash-locked Python
+# environment that the Cursor cloud-agent install step (environment.json)
+# installs with `pip install --require-hashes --only-binary :all:`.
+#
+# Regenerate it when computer-use-demo's requirements change by rerunning the
+# command in its header from the repository root. To also refresh the pins,
+# add --upgrade and move --exclude-newer to a date at least a week in the
+# past, so that just-published releases are not locked in.
+-r ../computer-use-demo/dev-requirements.txt
+# Imported by computer_use_demo and its tests; recent anthropic releases no
+# longer depend on it.
+httpx
+# Replaces the unpinned `pip install --upgrade pip`.
+pip
